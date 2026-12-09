@@ -306,6 +306,7 @@ results = await cognee.search("Tell me about Alice")
 | [memory-bank-mcp](#memory-bank-mcp) | growing | file system | 8 | Cline, Cursor |
 | [neo4j agent memory MCP](#neo4j-agent-memory) | growing | Neo4j | 6 | Any MCP client |
 | [kuzu-memory-graph-mcp](#kuzu-memory-graph-mcp) | growing | Kuzu | 5 | Any MCP client |
+| [MemoryRouter](#memoryrouter) | growing | hosted vault | 7 core | ChatGPT, Claude, Codex, Cursor, any MCP client |
 
 ---
 
@@ -397,6 +398,19 @@ results = await cognee.search("Tell me about Alice")
 > High-performance LLM memory server using **Kuzu** graph database with semantic search. In-process, sub-3ms recall.
 
 - **GitHub**: https://github.com/jkear/kuzu-memory-graph-mcp
+
+---
+
+### MemoryRouter
+
+> Hosted memory service reached over a remote Streamable HTTP MCP endpoint with OAuth. One user-selected vault is shared across the clients a person connects, so a preference saved in ChatGPT can be recalled in Claude, Codex or Cursor without re-explaining it. Average recall is 300 to 500 ms for a typical vault.
+
+- **Website**: https://memoryrouter.ai
+- **Docs**: https://docs.memoryrouter.ai/mcp
+- **Endpoint**: `https://mcp.memoryrouter.ai/mcp`
+- **Auth**: OAuth with PKCE. The user picks one vault and approves read or read/write scopes.
+- **Tools**: `search_memories`, `date_search_memories`, `store_memory`, `memory_status`, `consolidate_memories`, `commit_reflections`, `inspect_memory`
+- **SDK**: https://github.com/John-Rood/memoryrouter-sdk
 
 ---
 
