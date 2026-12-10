@@ -306,6 +306,7 @@ results = await cognee.search("Tell me about Alice")
 | [memory-bank-mcp](#memory-bank-mcp) | growing | file system | 8 | Cline, Cursor |
 | [neo4j agent memory MCP](#neo4j-agent-memory) | growing | Neo4j | 6 | Any MCP client |
 | [kuzu-memory-graph-mcp](#kuzu-memory-graph-mcp) | growing | Kuzu | 5 | Any MCP client |
+| [Leftoff](#leftoff) | 4 | Markdown in the repo (`.handoff/`) | 6 | Claude Code, Cursor, Codex |
 
 ---
 
@@ -397,6 +398,16 @@ results = await cognee.search("Tell me about Alice")
 > High-performance LLM memory server using **Kuzu** graph database with semantic search. In-process, sub-3ms recall.
 
 - **GitHub**: https://github.com/jkear/kuzu-memory-graph-mcp
+
+---
+
+### Leftoff
+
+> Free MIT CLI that saves shared project memory as plain markdown in the repo's `.handoff/` folder and hooks Claude Code, Cursor and Codex so new sessions start from a short summary. Ships a local stdio MCP server with six tools: `leftoff_read`, `leftoff_save`, `leftoff_decision`, `leftoff_status`, `leftoff_brief` and `leftoff_search`. Listed in the official MCP Registry as `io.github.Leftoff/leftoff`.
+
+- **GitHub**: https://github.com/Leftoff/leftoff
+- **Website**: https://leftoffai.com
+- **Install**: `npx -y leftoff-ai mcp`
 
 ---
 
@@ -617,6 +628,7 @@ Memory tools specifically designed for AI coding assistants and developer workfl
 | [Graphiti MCP](https://github.com/getzep/graphiti) | ~24k | Temporal knowledge graph | Docker + config |
 | [memorix](https://github.com/AVIDS2/memorix) | 144 | Cross-IDE (10 tools): git memory + reasoning memory; 22 tools | MCP |
 | [Official MCP Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) | — | Reference knowledge graph impl; JSON file backend | MCP |
+| [Leftoff](https://github.com/Leftoff/leftoff) | 4 | Markdown handoff in the repo's `.handoff/` folder; hooks load a short summary at session start; works with Cursor and Codex too; 6 MCP tools | `npx leftoff-ai init` |
 
 **Awesome lists:**
 - [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — skills, hooks, slash-commands, plugins
